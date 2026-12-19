@@ -1,0 +1,14 @@
+{
+  "loader": "forge:obj",
+  "model": "violinblade:models/item/obj/violin.obj",
+  "flip_v": true,
+  "textures": {
+    "particle": "violinblade:item/violin",
+    "texture": "violinblade:item/violin"
+  },
+  "display": {
+    "thirdperson_righthand": { "rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [1, 1, 1] },
+    "firstperson_righthand": { "rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [1, 1, 1] },
+    "gui": { "rotation": [30, 225, 0], "scale": [0.6, 0.6, 0.6] }
+  }
+}
