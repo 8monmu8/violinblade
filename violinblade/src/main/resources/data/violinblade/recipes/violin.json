@@ -1,6 +1,0 @@
-{
-  "type": "minecraft:crafting_shaped",
-  "pattern": [" P ", "PIP", " P "],
-  "key": { "P": { "item": "minecraft:oak_planks" }, "I": { "item": "minecraft:iron_ingot" } },
-  "result": { "item": "violinblade:violin" }
-}
