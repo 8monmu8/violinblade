@@ -1,0 +1,7 @@
+{
+  "parent": "item/handheld",
+  "textures": { "layer0": "violinblade:item/swift_sword" },
+  "overrides": [
+    { "predicate": { "violinblade:violin_pair": 1 }, "model": "violinblade:item/swift_sword_bow" }
+  ]
+}

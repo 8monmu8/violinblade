@@ -29,8 +29,8 @@ public class ClientSetup {
      */
     private static boolean isBowMode(ItemStack stack, LivingEntity entity) {
         if (entity == null) return false;
-        boolean inOffhand = entity.getOffhandItem() == stack;
-        boolean mainIsViolin = entity.getMainHandItem().getItem() instanceof ViolinItem;
-        return inOffhand && mainIsViolin;
+    boolean inMainHand = entity.getMainHandItem() == stack;
+    boolean offhandIsViolin = entity.getOffhandItem().getItem() instanceof ViolinItem;
+    return inMainHand && offhandIsViolin;
     }
 }
